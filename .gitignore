@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Compilation output
+dist/
+
+# Configuration and Secrets
+.env
+
+# Database files
+*.sqlite
+*.sqlite-journal
+
+# Logs
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
